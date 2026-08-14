@@ -10,24 +10,24 @@ Using a **real-world dataset of 2024 data science job postings** — including t
 
 ## Skills Showcasted 
 
-- **⚙️ Data Transformation (ETL) with Power Query:** Cleaned and transformed raw job posting data by handling missing values, correcting data types, and creating calculated columns to prepare it for analysis.
-- **📊 Implicit Measures & KPIs:** Developed measures to generate key insights such as `Median Yearly Salary` and `Total Job Count`, enabling meaningful performance tracking.
+- **Data Transformation (ETL) with Power Query:** Cleaned and transformed raw job posting data by handling missing values, correcting data types, and creating calculated columns to prepare it for analysis.
+- **Implicit Measures & KPIs:** Developed measures to generate key insights such as `Median Yearly Salary` and `Total Job Count`, enabling meaningful performance tracking.
 
-- **📈 Core Visualizations:** Utilized **Column, Bar, Line,** and **Area charts** to compare job counts, analyze salary patterns, and identify hiring trends over time.
+- **Core Visualizations:** Utilized **Column, Bar, Line,** and **Area charts** to compare job counts, analyze salary patterns, and identify hiring trends over time.
 
-- **🌍 Geospatial Analysis:** Implemented **Map visuals** to illustrate the global distribution of data-related roles and regional demand patterns.
+- **Geospatial Analysis:** Implemented **Map visuals** to illustrate the global distribution of data-related roles and regional demand patterns.
 
-- **🧮 KPI Indicators & Tables:** Designed **Card visuals** for high-level metrics and interactive **Tables** for detailed, sortable insights.
+- **KPI Indicators & Tables:** Designed **Card visuals** for high-level metrics and interactive **Tables** for detailed, sortable insights.
 
-- **🎨 Dashboard Design:** Built an intuitive and visually structured layout, combining multiple chart types to effectively communicate the data story.
+- **Dashboard Design:** Built an intuitive and visually structured layout, combining multiple chart types to effectively communicate the data story.
 
-- **🖱️ Interactive Reporting:**
+- **Interactive Reporting:**
 
-    - **🔎 Slicers:** Enabled dynamic filtering by job title and other attributes.
+    - **Slicers:** Enabled dynamic filtering by job title and other attributes.
 
-    - **🔘 Buttons & Bookmarks:** Created smooth navigation between report views.
+    - **Buttons & Bookmarks:** Created smooth navigation between report views.
 
-    - **🔍 Drill-Through:** Allowed users to move from summary insights to detailed, contextual analysis.
+    - **Drill-Through:** Allowed users to move from summary insights to detailed, contextual analysis.
   
 ## Dashboard Overview 
 
